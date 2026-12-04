@@ -20,11 +20,24 @@ research:  "Generative Cyber Digital Twin for Proactive Defence" — IEEE summit
 interning: AI & ML @ Fox Trading Solutions
 ```
 
+### `~/featured`
+
+<table><tr><td>
+
+#### 🎭 [Multi-Modal Deepfake Authenticator](https://github.com/vamsi-boi/DeepfakeAuthenticator)
+
+Detects manipulated media by checking **video and audio together**: an EfficientNetB0 model scans frames, a 1D-CNN reads the voice's MFCCs, and a weighted fusion gives one real-or-fake verdict through a Flask web app.
+
+![Python](https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=22D3EE)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0A0A0A?style=flat-square&logo=tensorflow&logoColor=22D3EE)
+![Flask](https://img.shields.io/badge/Flask-0A0A0A?style=flat-square&logo=flask&logoColor=22D3EE)
+
+</td></tr></table>
+
 ### `~/projects`
 
 | | Project | What it does |
 |:-:|---|---|
-| 🎭 | [**DeepfakeAuthenticator**](https://github.com/vamsi-boi/DeepfakeAuthenticator) | Multi-modal deepfake detector for video + audio (EfficientNetB0 · 1D-CNN · Flask) |
 | 🎙️ | [**ai-interview-coach**](https://github.com/vamsi-boi/ai-interview-coach) | Records your interview answers on camera, gives live feedback and an AI-coached report (Python · JS) |
 | 🌾 | [**crop-advisory-system**](https://github.com/vamsi-boi/crop-advisory-system) | Recommends crops from soil nutrients, pH and weather data (Streamlit) |
 | 📍 | [**sih-2025-geofencing**](https://github.com/vamsi-boi/sih-2025-geofencing-) | Geofencing solution built for Smart India Hackathon 2025 |
